@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 300" font-family="Segoe UI, Arial, sans-serif" role="img" aria-label="Antes: X visible en la esquina. Después: pantalla limpia.">
+  <rect width="860" height="300" rx="14" fill="#0f1722"/>
+  <g>
+    <rect x="30" y="60" width="385" height="210" rx="10" fill="#1d2b3f" stroke="#41587a" stroke-width="3"/>
+    <rect x="46" y="76" width="353" height="178" fill="#2f6fb3"/>
+    <rect x="80" y="110" width="180" height="104" rx="4" fill="#e9f1fa"/><rect x="80" y="110" width="180" height="16" rx="4" fill="#9fbbd9"/>
+    <rect x="366" y="84" width="25" height="25" fill="#f3f3f3" stroke="#d33a3a" stroke-width="3"/>
+    <path d="M373 91l11 11M384 91l-11 11" stroke="#d33a3a" stroke-width="3"/>
+    <circle cx="378.500" cy="96.500" r="27" fill="none" stroke="#ffd166" stroke-width="3" stroke-dasharray="6 5"/>
+  </g>
+  <g>
+    <rect x="445" y="60" width="385" height="210" rx="10" fill="#1d2b3f" stroke="#41587a" stroke-width="3"/>
+    <rect x="461" y="76" width="353" height="178" fill="#2f6fb3"/>
+    <rect x="495" y="110" width="180" height="104" rx="4" fill="#e9f1fa"/><rect x="495" y="110" width="180" height="16" rx="4" fill="#9fbbd9"/>
+  </g>
+  <text x="222" y="40" fill="#f2f6fb" font-size="20" font-weight="600" text-anchor="middle">Antes: la X parpadea</text>
+  <text x="637" y="40" fill="#f2f6fb" font-size="20" font-weight="600" text-anchor="middle">Después: pantalla limpia</text>
+</svg>
