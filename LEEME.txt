@@ -1,0 +1,26 @@
+﻿Spacedesk Viewer Fix (Windows 7) - quita la X que parpadea en spacedesk Viewer (pantalla completa)
+
+INSTALAR O ACTUALIZAR (en el equipo donde esta el Viewer)
+1. Extrae el ZIP completo en una carpeta.
+2. Doble clic en INSTALAR.bat y acepta el permiso de administrador.
+   Sustituye solo a la version anterior; no hace falta desinstalarla.
+3. Abre spacedesk Viewer y conectate a pantalla completa.
+
+PLAN B, SI LA X SIGUE SALIENDO
+1. Desactiva "Full screen upon connect" en los ajustes del Viewer.
+2. Conectate y deja el Viewer en modo ventana.
+3. Pulsa Ctrl+Alt+F: la imagen llenara la pantalla sin usar la pantalla
+   completa de spacedesk. Pulsa otra vez para volver.
+
+CONTROLES
+Ctrl+Alt+F   Pantalla completa sin X (plan B)
+Ctrl+Alt+H   Mostrar u ocultar la X
+Ctrl+Alt+Q   Cerrar spacedesk Viewer
+Sin teclado: icono del escudo junto al reloj (menu con el boton derecho,
+o manteniendo pulsado en pantalla tactil).
+
+SI ALGO FALLA
+Abre un issue en GitHub y adjunta C:\Program Files\SpacedeskViewerFix\registro.txt
+
+QUITAR
+Doble clic en DESINSTALAR.bat
